@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ماه‌پوش | فروشگاه لباس</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f7f5f2;
+            color: #222;
+        }
+
+        /* نوار بالا */
+
+        nav {
+            background: white;
+            height: 75px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 7%;
+
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #777;
+        }
+
+
+        /* بخش اصلی */
+
+        .hero {
+            min-height: 500px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 60px 7%;
+            gap: 50px;
+        }
+
+        .hero-text {
+            width: 45%;
+        }
+
+        .hero-text small {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            margin: 20px 0;
+        }
+
+        .hero-text p {
+            color: #666;
+            line-height: 2;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            background: #222;
+            color: white;
+
+            border: none;
+            padding: 14px 30px;
+
+            cursor: pointer;
+        }
+
+
+        /* جای تصویر بزرگ */
+
+        .hero-image {
+            width: 50%;
+            height: 400px;
+
+            background: #ddd9d2;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #999;
+        }
+
+
+        /* دسته بندی */
+
+        .categories {
+            background: white;
+            padding: 70px 7%;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .title h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .title p {
+            color: #888;
+        }
+
+        .category-boxes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .category {
+            height: 180px;
+
+            background: #e5e1da;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 20px;
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+        }
+
+
+        /* محصولات */
+
+        .products {
+            padding: 80px 7%;
+        }
+
+        .product-boxes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .product {
+            background: white;
+        }
+
+        .product-image {
+            height: 280px;
+
+            background: #ddd9d2;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #999;
+        }
+
+        .product-info {
+            padding: 18px;
+        }
+
+        .product-info h3 {
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            color: #888;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-weight: bold;
+        }
+
+
+        /* تخفیف */
+
+        .discount {
+            margin: 20px 7% 80px;
+
+            background: #222;
+            color: white;
+
+            padding: 60px;
+
+            text-align: center;
+        }.discount h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .discount p {
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .discount button {
+            padding: 12px 30px;
+
+            background: white;
+            color: #222;
+
+            border: none;
+        }
+
+
+        /* درباره ما */
+
+        .about {
+            background: white;
+
+            padding: 70px 7%;
+
+            text-align: center;
+        }
+
+        .about h2 {
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+
+            color: #777;
+            line-height: 2;
+        }
+
+
+        /* فوتر */
+
+        footer {
+            background: #222;
+            color: white;
+
+            padding: 50px 7%;
+        }
+
+        .footer-box {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        footer h3 {
+            margin-bottom: 20px;
+        }
+
+        footer p {
+            color: #aaa;
+            line-height: 2;
+        }
+
+        footer a {
+            display: block;
+
+            color: #aaa;
+            text-decoration: none;
+
+            margin-bottom: 10px;
+        }
+
+        .copyright {
+            border-top: 1px solid #444;
+
+            margin-top: 40px;
+            padding-top: 20px;
+
+            text-align: center;
+
+            color: #777;
+        }
+
+
+        /* موبایل */
+
+        @media(max-width: 800px) {
+
+            .hero {
+                flex-direction: column;
+            }
+
+            .hero-text,
+            .hero-image {
+                width: 100%;
+            }
+
+            .category-boxes {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .product-boxes {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-box {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media(max-width: 500px) {
+
+            nav ul {
+                gap: 10px;
+            }
+
+            .hero-text h1 {
+                font-size: 40px;
+            }
+
+            .category-boxes,
+            .product-boxes {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- نوار منو -->
+
+    <nav>
+
+        <div class="logo">
+            ماه‌پوش
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="#">خانه</a>
+            </li>
+
+            <li>
+                <a href="#categories">دسته‌بندی‌ها</a>
+            </li>
+
+            <li>
+                <a href="#products">محصولات</a>
+            </li>
+
+            <li>
+                <a href="#about">درباره ما</a>
+            </li>
+
+            <li>
+                <a href="#contact">تماس با ما</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- بخش اصلی -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <small>
+                مجموعه جدید ۱۴۰۵
+            </small>
+
+            <h1>
+                استایل خودت را انتخاب کن
+            </h1>
+
+            <p>
+                جدیدترین مدل‌های لباس زنانه و مردانه
+                با طراحی ساده و شیک.
+            </p>
+
+            <button>
+                مشاهده محصولات
+            </button>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            جای تصویر
+
+        </div>
+
+    </section>
+
+
+    <!-- دسته بندی -->
+
+    <section class="categories" id="categories">
+
+        <div class="title">
+
+            <h2>
+                دسته‌بندی محصولات
+            </h2>
+
+            <p>
+                محصول مورد علاقه خود را پیدا کنید
+            </p>
+
+        </div>
+
+
+        <div class="category-boxes">
+
+            <div class="category">
+                لباس زنانه
+            </div>
+
+            <div class="category">
+                لباس مردانه
+            </div>
+
+            <div class="category">
+                کفش
+            </div>
+
+            <div class="category">
+                کیف و اکسسوری
+            </div>
+
+        </div>
+
+    </section><!-- محصولات -->
+
+    <section class="products" id="products">
+
+        <div class="title">
+
+            <h2>
+                جدیدترین محصولات
+            </h2>
+
+            <p>
+                انتخاب‌های جدید ماه‌پوش
+            </p>
+
+        </div>
+
+
+        <div class="product-boxes">
+
+
+            <div class="product">
+
+                <div class="product-image">
+                    جای تصویر
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        مانتوی لینن
+                    </h3>
+
+                    <p>
+                        رنگ کرم
+                    </p>
+
+                    <div class="price">
+                        ۲,۴۵۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="product">
+
+                <div class="product-image">
+                    جای تصویر
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        شومیز ساده
+                    </h3>
+
+                    <p>
+                        رنگ سفید
+                    </p>
+
+                    <div class="price">
+                        ۱,۳۵۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="product">
+
+                <div class="product-image">
+                    جای تصویر
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        شلوار پارچه‌ای
+                    </h3>
+
+                    <p>
+                        رنگ مشکی
+                    </p>
+
+                    <div class="price">
+                        ۱,۸۰۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="product">
+
+                <div class="product-image">
+                    جای تصویر
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        کت اسپرت
+                    </h3>
+
+                    <p>
+                        رنگ طوسی
+                    </p>
+
+                    <div class="price">
+                        ۳,۲۰۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- تخفیف -->
+
+    <section class="discount">
+
+        <h2>
+            تخفیف ویژه
+        </h2>
+
+        <p>
+            تا ۳۰٪ تخفیف روی محصولات منتخب
+        </p>
+
+        <button>
+            مشاهده تخفیف‌ها
+        </button>
+
+    </section>
+
+
+    <!-- درباره -->
+
+    <section class="about" id="about">
+
+        <h2>
+            درباره ماه‌پوش
+        </h2>
+
+        <p>
+            ماه‌پوش یک فروشگاه اینترنتی با تمرکز بر
+            پوشاک مدرن و باکیفیت است.
+            هدف ما ارائه تجربه‌ای ساده و لذت‌بخش
+            برای انتخاب و خرید لباس است.
+        </p>
+
+    </section>
+
+
+    <!-- فوتر -->
+
+    <footer id="contact">
+
+        <div class="footer-box">
+
+            <div>
+
+                <h3>
+                    ماه‌پوش
+                </h3>
+
+                <p>
+                    فروشگاه آنلاین پوشاک
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    دسترسی سریع
+                </h3>
+
+                <a href="#">
+                    خانه
+                </a>
+
+                <a href="#">
+                    محصولات
+                </a>
+
+                <a href="#">
+                    تخفیف‌ها
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    تماس با ما
+                </h3>
+
+                <p>
+                    تلفن: ۰۹۱۲۱۲۳۴۵۶۷۸
+                </p>
+
+                <p>
+                    ایمیل: info@example.ir
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © ۱۴۰۵ ماه‌پوش — تمامی حقوق محفوظ است.
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>

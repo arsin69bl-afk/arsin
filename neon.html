@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>نئون نایت | فروشگاه لباس</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            font-family: Tahoma, Arial, sans-serif;
+
+            background: #07070b;
+
+            color: white;
+
+            overflow-x: hidden;
+        }
+
+
+        /* ================= نور پس زمینه ================= */
+
+        body::before {
+
+            content: "";
+
+            position: fixed;
+
+            width: 500px;
+
+            height: 500px;
+
+            background: #ff00cc;
+
+            filter: blur(180px);
+
+            opacity: 0.13;
+
+            top: -150px;
+
+            right: -150px;
+
+            pointer-events: none;
+        }
+
+
+        body::after {
+
+            content: "";
+
+            position: fixed;
+
+            width: 450px;
+
+            height: 450px;
+
+            background: #00ffff;
+
+            filter: blur(180px);
+
+            opacity: 0.10;
+
+            bottom: -150px;
+
+            left: -150px;
+
+            pointer-events: none;
+        }
+
+
+        /* ================= TOP BAR ================= */
+
+        .top-bar {
+
+            height: 35px;
+
+            background: #0d0d13;
+
+            border-bottom: 1px solid #272733;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 11px;
+
+            color: #aaa;
+        }
+
+
+        .top-bar span {
+
+            color: #ff2bd6;
+
+            margin-right: 5px;
+        }
+
+
+        /* ================= HEADER ================= */
+
+        header {
+
+            height: 80px;
+
+            padding: 0 6%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            background: rgba(7,7,11,0.9);
+
+            border-bottom: 1px solid #22222d;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 10;
+
+            backdrop-filter: blur(15px);
+        }
+
+
+        .logo {
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+
+            color: white;
+
+            text-shadow:
+                0 0 5px #fff,
+                0 0 15px #ff00cc,
+                0 0 30px #ff00cc;
+        }
+
+
+        nav {
+
+            display: flex;
+
+            gap: 25px;
+        }
+
+
+        nav a {
+
+            color: #aaa;
+
+            text-decoration: none;
+
+            font-size: 12px;
+
+            transition: 0.3s;
+        }
+
+
+        nav a:hover {
+
+            color: #00ffff;
+
+            text-shadow: 0 0 10px #00ffff;
+        }
+
+
+        .cart {
+
+            width: 35px;
+
+            height: 35px;
+
+            border: 1px solid #ff00cc;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 8px #ff00cc;
+
+            cursor: pointer;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+
+            min-height: 560px;
+
+            padding: 70px 6%;
+
+            display: grid;
+
+            grid-template-columns: 0.8fr 1.2fr;
+
+            gap: 25px;
+        }
+
+
+        .hero-main {
+
+            min-height: 500px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #18071c,
+                    #090912
+                );
+
+            border: 1px solid #ff00cc;
+
+            box-shadow:
+                inset 0 0 40px rgba(255,0,204,0.08),
+                0 0 20px rgba(255,0,204,0.12);
+
+            padding: 50px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+        }
+
+
+        .hero-main small {
+
+            color: #00ffff;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .hero-main h1 {
+
+            font-size: 62px;
+
+            line-height: 1.15;margin-bottom: 20px;
+
+text-shadow:
+    0 0 10px rgba(255,255,255,0.4),
+    0 0 30px rgba(255,0,204,0.4);
+}
+
+
+.hero-main p {
+
+color: #999;
+
+line-height: 2;
+
+font-size: 13px;
+
+margin-bottom: 30px;
+}
+
+
+.neon-button {
+
+width: fit-content;
+
+padding: 13px 30px;
+
+background: transparent;
+
+color: #fff;
+
+border: 1px solid #00ffff;
+
+box-shadow:
+    0 0 8px rgba(0,255,255,0.7);
+
+cursor: pointer;
+
+font-family: inherit;
+
+transition: 0.3s;
+}
+
+
+.neon-button:hover {
+
+background: #00ffff;
+
+color: #050509;
+
+box-shadow:
+    0 0 20px #00ffff,
+    0 0 40px rgba(0,255,255,0.6);
+}
+
+
+.hero-image {
+
+min-height: 500px;
+
+background:
+    linear-gradient(
+        135deg,
+        #11111a,
+        #19091d
+    );
+
+border: 1px solid #333;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+color: #555;
+
+position: relative;
+}
+
+
+.hero-image::before {
+
+content: "NIGHT COLLECTION";
+
+position: absolute;
+
+top: 25px;
+
+right: 25px;
+
+color: #ff2bd6;
+
+font-size: 11px;
+
+letter-spacing: 2px;
+
+text-shadow:
+    0 0 10px #ff00cc;
+}
+
+
+/* ================= SECTION ================= */
+
+.section {
+
+padding: 30px 6% 80px;
+}
+
+
+.section-title {
+
+display: flex;
+
+align-items: end;
+
+justify-content: space-between;
+
+margin-bottom: 30px;
+}
+
+
+.section-title h2 {
+
+font-size: 30px;
+
+text-shadow:
+    0 0 15px rgba(255,0,204,0.5);
+}
+
+
+.section-title span {
+
+color: #666;
+
+font-size: 12px;
+}
+
+
+/* ================= CATEGORIES ================= */
+
+.categories {
+
+display: grid;
+
+grid-template-columns:
+    1fr
+    1fr
+    1.5fr
+    1fr;
+
+gap: 12px;
+}
+
+
+.category {
+
+height: 120px;
+
+background: #0d0d13;
+
+border: 1px solid #252530;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+position: relative;
+
+transition: 0.3s;
+}
+
+
+.category:nth-child(1) {
+
+border-color: #ff00cc;
+}
+
+
+.category:nth-child(2) {
+
+border-color: #00ffff;
+}
+
+
+.category:nth-child(3) {
+
+border-color: #7d3cff;
+}
+
+
+.category:hover {
+
+transform: translateY(-5px);
+
+box-shadow:
+    0 0 20px rgba(255,0,204,0.3);
+}
+
+
+/* ================= PRODUCTS ================= */
+
+.products {
+
+display: grid;
+
+grid-template-columns:
+    repeat(4, 1fr);
+
+gap: 15px;
+}
+
+
+.product {
+
+background: #0d0d13;
+
+border: 1px solid #24242e;
+
+transition: 0.3s;
+}
+
+
+.product:hover {
+
+border-color: #ff00cc;
+
+box-shadow:
+    0 0 20px rgba(255,0,204,0.18);
+
+transform: translateY(-6px);
+}
+
+
+.product-image {
+
+height: 270px;
+
+background:
+    linear-gradient(
+        145deg,
+        #171721,
+        #0b0b10
+    );
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+color: #444;
+
+font-size: 12px;
+}
+
+
+.product-info {padding: 16px;
+        }
+
+
+        .product-info h3 {
+
+            font-size: 14px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .product-info p {
+
+            color: #666;
+
+            font-size: 11px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .product-bottom {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+        }
+
+
+        .price {
+
+            color: #00ffff;
+
+            font-size: 12px;
+
+            text-shadow:
+                0 0 8px rgba(0,255,255,0.6);
+        }
+
+
+        .add {
+
+            width: 30px;
+
+            height: 30px;
+
+            border-radius: 50%;
+
+            border: 1px solid #ff00cc;
+
+            background: transparent;
+
+            color: #ff00cc;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 0 7px rgba(255,0,204,0.5);
+        }
+
+
+        /* ================= DJ BANNER ================= */
+
+        .club-banner {
+
+            margin: 20px 6% 80px;
+
+            min-height: 260px;
+
+            background:
+                linear-gradient(
+                    120deg,
+                    #160019,
+                    #070719,
+                    #001717
+                );
+
+            border-top: 1px solid #ff00cc;
+
+            border-bottom: 1px solid #00ffff;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .club-banner::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+
+            height: 300px;
+
+            background: #ff00cc;
+
+            filter: blur(100px);
+
+            opacity: 0.2;
+        }
+
+
+        .club-content {
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        .club-content small {
+
+            color: #00ffff;
+
+            letter-spacing: 4px;
+        }
+
+
+        .club-content h2 {
+
+            font-size: 50px;
+
+            margin: 15px 0;
+
+            text-shadow:
+                0 0 10px #ff00cc,
+                0 0 30px #ff00cc;
+        }
+
+
+        .club-content p {
+
+            color: #aaa;
+
+            font-size: 13px;
+
+            margin-bottom: 20px;
+        }
+
+
+        /* ================= کوچیک های ویژه ================= */
+
+        .mini-products {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 15px;
+        }
+
+
+        .mini-product {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            padding: 15px;
+
+            background: #0d0d13;
+
+            border: 1px solid #24242e;
+        }
+
+
+        .mini-image {
+
+            width: 75px;
+
+            height: 75px;
+
+            flex-shrink: 0;
+
+            background: #191923;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #444;
+        }
+
+
+        .mini-product h3 {
+
+            font-size: 13px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .mini-product p {
+
+            color: #00ffff;
+
+            font-size: 11px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+
+            background: #040407;
+
+            border-top: 1px solid #222;
+
+            padding: 45px 6% 20px;
+        }
+
+
+        .footer-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr 1fr;
+
+            gap: 30px;
+        }
+
+
+        footer h3 {
+
+            margin-bottom: 15px;
+
+            font-size: 16px;
+
+            text-shadow:
+                0 0 8px #ff00cc;
+        }
+
+
+        footer p,
+        footer a {
+
+            display: block;
+
+            color: #666;
+
+            text-decoration: none;
+
+            font-size: 11px;
+
+            line-height: 2;
+
+        }
+
+
+        footer a:hover {
+
+            color: #00ffff;
+        }
+
+
+        .copyright {
+
+            margin-top: 35px;
+
+            padding-top: 15px;border-top: 1px solid #1d1d24;
+
+text-align: center;
+
+color: #444;
+
+font-size: 10px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width: 850px) {
+
+.hero {
+
+    grid-template-columns: 1fr;
+}
+
+
+.categories {
+
+    grid-template-columns:
+        repeat(2, 1fr);
+}
+
+
+.products {
+
+    grid-template-columns:
+        repeat(2, 1fr);
+}
+
+
+.mini-products {
+
+    grid-template-columns: 1fr;
+}
+
+
+.footer-grid {
+
+    grid-template-columns:
+        1fr 1fr;
+}
+
+}
+
+
+@media(max-width: 550px) {
+
+nav {
+
+    display: none;
+}
+
+
+.hero-main h1 {
+
+    font-size: 43px;
+}
+
+
+.hero-main {
+
+    padding: 35px;
+}
+
+
+.hero-image {
+
+    min-height: 300px;
+}
+
+
+.categories {
+
+    grid-template-columns: 1fr 1fr;
+}
+
+
+.products {
+
+    grid-template-columns: 1fr;
+}
+
+
+.club-content h2 {
+
+    font-size: 35px;
+}
+
+
+.footer-grid {
+
+    grid-template-columns: 1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- نوار بالا -->
+
+<div class="top-bar">
+
+✦
+<span>
+NIGHT DROP
+</span>
+
+مجموعه شبانه جدید منتشر شد
+
+</div>
+
+
+<!-- هدر -->
+
+<header>
+
+
+<div class="logo">
+NEON
+</div>
+
+
+<nav>
+
+<a href="#">
+    خانه
+</a>
+
+<a href="#">
+    فروشگاه
+</a>
+
+<a href="#">
+    لباس‌ها
+</a>
+
+<a href="#">
+    کفش
+</a>
+
+<a href="#">
+    تخفیف
+</a>
+
+</nav>
+
+
+<div class="cart">
+🛒
+</div>
+
+
+</header>
+
+
+<!-- هیرو -->
+
+<section class="hero">
+
+
+<div class="hero-main">
+
+<small>
+    COLLECTION 01 / NIGHT
+</small>
+
+
+<h1>
+    شب،
+    برای
+    درخشیدن است.
+</h1>
+
+
+<p>
+    لباس‌هایی برای وقتی که
+    نمی‌خواهی در جمع گم شوی.
+</p>
+
+
+<button class="neon-button">
+    ورود به کالکشن
+</button>
+
+</div>
+
+
+<div class="hero-image">
+
+جای تصویر
+
+</div>
+
+
+</section>
+
+
+<!-- دسته بندی -->
+
+<section class="section">
+
+
+<div class="section-title">
+
+<h2>
+    انتخاب کن
+</h2>
+
+<span>
+    CATEGORY / 04
+</span>
+
+</div>
+
+
+<div class="categories">
+
+
+<div class="category">
+    لباس شب
+</div>
+
+
+<div class="category">
+    استریت‌ور
+</div>
+
+
+<div class="category">
+    کت و ژاکت
+</div>
+
+
+<div class="category">
+    اکسسوری
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<!-- محصولات -->
+
+<section class="section">
+
+
+<div class="section-title">
+
+<h2>
+    DROP جدید
+</h2>
+
+<span>
+    04 ITEMS
+</span>
+
+</div>
+
+
+<div class="products">
+
+
+<div class="product">
+
+    <div class="product-image">
+        جای تصویر
+    </div>
+
+    <div class="product-info">
+
+        <h3>
+            کت نئون مشکی
+        </h3>
+
+        <p>
+            NIGHT / BLACK
+        </p>
+
+        <div class="product-bottom"><div class="price">
+            ۳,۸۰۰,۰۰۰ تومان
+        </div>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        هودی بنفش
+    </h3>
+
+    <p>
+        PURPLE / OVERSIZE
+    </p>
+
+    <div class="product-bottom">
+
+        <div class="price">
+            ۲,۱۰۰,۰۰۰ تومان
+        </div>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        شلوار کارگو
+    </h3>
+
+    <p>
+        URBAN / BLACK
+    </p>
+
+    <div class="product-bottom">
+
+        <div class="price">
+            ۲,۴۰۰,۰۰۰ تومان
+        </div>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        تی‌شرت گرافیکی
+    </h3>
+
+    <p>
+        NEON / LIMITED
+    </p>
+
+    <div class="product-bottom">
+
+        <div class="price">
+            ۱,۲۰۰,۰۰۰ تومان
+        </div>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<!-- بنر کلابی -->
+
+<section class="club-banner">
+
+
+<div class="club-content">
+
+<small>
+FRIDAY NIGHT
+</small>
+
+
+<h2>
+NIGHT SALE
+</h2>
+
+
+<p>
+تا ۵۰٪ تخفیف روی انتخاب‌های شبانه
+</p>
+
+
+<button class="neon-button">
+ورود به حراج
+</button>
+
+</div>
+
+
+</section>
+
+
+<!-- محصولات کوچک -->
+
+<section class="section">
+
+
+<div class="section-title">
+
+<h2>
+انتخاب‌های سریع
+</h2>
+
+<span>
+HOT PICKS
+</span>
+
+</div>
+
+
+<div class="mini-products">
+
+
+<div class="mini-product">
+
+<div class="mini-image">
+    تصویر
+</div>
+
+<div>
+
+    <h3>
+        عینک شب
+    </h3>
+
+    <p>
+        ۸۵۰,۰۰۰ تومان
+    </p>
+
+</div>
+
+</div>
+
+
+<div class="mini-product">
+
+<div class="mini-image">
+    تصویر
+</div>
+
+<div>
+
+    <h3>
+        کیف زنجیری
+    </h3>
+
+    <p>
+        ۱,۴۰۰,۰۰۰ تومان
+    </p>
+
+</div>
+
+</div>
+
+
+<div class="mini-product">
+
+<div class="mini-image">
+    تصویر
+</div>
+
+<div><h3>
+    دستبند نئون
+</h3>
+
+<p>
+    ۵۹۰,۰۰۰ تومان
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<!-- فوتر -->
+
+<footer>
+
+
+<div class="footer-grid">
+
+
+<div>
+
+<h3>
+NEON
+</h3>
+
+<p>
+فروشگاه پوشاک شبانه
+برای استایل‌های متفاوت.
+</p>
+
+</div>
+
+
+<div>
+
+<h3>
+فروشگاه
+</h3>
+
+<a href="#">
+لباس‌ها
+</a>
+
+<a href="#">
+کفش
+</a>
+
+<a href="#">
+اکسسوری
+</a>
+
+</div>
+
+
+<div>
+
+<h3>
+راهنما
+</h3>
+
+<a href="#">
+ارسال سفارش
+</a>
+
+<a href="#">
+بازگشت کالا
+</a>
+
+<a href="#">
+سوالات متداول
+</a>
+
+</div>
+
+
+<div>
+
+<h3>
+ارتباط
+</h3>
+
+<p>
+۰۹۱۲۱۲۳۴۵۶۷۸
+</p>
+
+<p>
+neon@example.ir
+</p>
+
+</div>
+
+
+</div>
+
+
+<div class="copyright">
+
+© ۱۴۰۵ NEON — ALL RIGHTS RESERVED
+
+</div>
+
+
+</footer>
+
+
+</body>
+
+</html>

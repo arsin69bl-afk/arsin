@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>بامداد | فروشگاه آنلاین</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            font-family: Tahoma, Arial, sans-serif;
+
+            background: #f8f6f3;
+
+            color: #292522;
+        }
+
+
+        /* ================= نوار اطلاع رسانی ================= */
+
+        .notice {
+
+            background: #292522;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 9px;
+
+            font-size: 12px;
+        }
+
+
+        /* ================= HEADER ================= */
+
+        header {
+
+            background: white;
+
+            padding: 18px 6%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            border-bottom: 1px solid #eee;
+        }
+
+
+        .logo {
+
+            font-size: 25px;
+
+            font-weight: bold;
+        }
+
+
+        nav {
+
+            display: flex;
+
+            gap: 25px;
+        }
+
+
+        nav a {
+
+            text-decoration: none;
+
+            color: #444;
+
+            font-size: 13px;
+        }
+
+
+        nav a:hover {
+
+            color: #a4775a;
+        }
+
+
+        .header-icons {
+
+            display: flex;
+
+            gap: 15px;
+
+            font-size: 18px;
+        }
+
+
+        /* ================= معرفی کوتاه ================= */
+
+        .intro {
+
+            padding: 45px 6% 25px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: end;
+        }
+
+
+        .intro h1 {
+
+            font-size: 38px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .intro p {
+
+            color: #888;
+
+            font-size: 14px;
+        }
+
+
+        .intro a {
+
+            color: #555;
+
+            text-decoration: none;
+
+            font-size: 13px;
+        }
+
+
+        /* ================= دسته بندی کوچک ================= */
+
+        .mini-categories {
+
+            padding: 0 6% 35px;
+
+            display: flex;
+
+            gap: 10px;
+
+            overflow-x: auto;
+        }
+
+
+        .mini-category {
+
+            background: white;
+
+            border: 1px solid #e5e0da;
+
+            padding: 10px 22px;
+
+            border-radius: 30px;
+
+            white-space: nowrap;
+
+            font-size: 13px;
+
+            cursor: pointer;
+        }
+
+
+        .mini-category:hover {
+
+            background: #292522;
+
+            color: white;
+        }
+
+
+        /* ================= محصولات ================= */
+
+        .products-section {
+
+            padding: 0 6% 70px;
+        }
+
+
+        .products {
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 16px;
+        }
+
+
+        .product {
+
+            background: white;
+
+            border: 1px solid #eee;
+
+            transition: 0.3s;
+        }
+
+
+        .product:hover {
+
+            transform: translateY(-5px);
+
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+        }
+
+
+        .product-image {
+
+            height: 260px;
+
+            background: #e8e1da;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #999;
+
+            font-size: 13px;
+        }
+
+
+        .product-info {
+
+            padding: 14px;
+        }
+
+
+        .product-info h3 {
+
+            font-size: 15px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .product-info p {
+
+            color: #999;
+
+            font-size: 12px;
+
+            margin-bottom: 10px;
+        }
+
+
+        .price {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+        }
+
+
+        .price strong {
+
+            font-size: 13px;
+        }
+
+
+        .add {
+
+            width: 28px;
+
+            height: 28px;
+
+            border-radius: 50%;
+
+            border: none;
+
+            background: #292522;color: white;
+
+cursor: pointer;
+}
+
+
+/* ================= کارت ویژه وسط ================= */
+
+.special {
+
+grid-column: span 2;
+
+grid-row: span 2;
+
+background: #cbb19c;
+
+min-height: 536px;
+
+padding: 35px;
+
+display: flex;
+
+flex-direction: column;
+
+justify-content: end;
+
+color: #292522;
+}
+
+
+.special small {
+
+margin-bottom: 10px;
+
+font-size: 12px;
+}
+
+
+.special h2 {
+
+font-size: 36px;
+
+margin-bottom: 12px;
+}
+
+
+.special p {
+
+max-width: 330px;
+
+line-height: 1.9;
+
+font-size: 13px;
+
+margin-bottom: 20px;
+}
+
+
+.special button {
+
+width: fit-content;
+
+padding: 11px 25px;
+
+border: none;
+
+background: #292522;
+
+color: white;
+
+font-family: inherit;
+}
+
+
+/* ================= پیشنهاد امروز ================= */
+
+.daily {
+
+margin: 0 6% 70px;
+
+background: #292522;
+
+color: white;
+
+padding: 35px;
+
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+
+gap: 30px;
+}
+
+
+.daily-text {
+
+flex: 1;
+}
+
+
+.daily-text small {
+
+color: #cbb19c;
+}
+
+
+.daily-text h2 {
+
+font-size: 30px;
+
+margin: 10px 0;
+}
+
+
+.daily-text p {
+
+color: #aaa;
+
+font-size: 13px;
+
+line-height: 1.8;
+}
+
+
+.daily-image {
+
+width: 260px;
+
+height: 180px;
+
+background: #3b3632;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+color: #777;
+}
+
+
+.daily button {
+
+padding: 11px 25px;
+
+background: #cbb19c;
+
+color: #292522;
+
+border: none;
+
+font-family: inherit;
+
+white-space: nowrap;
+}
+
+
+/* ================= نظرات ================= */
+
+.comments {
+
+padding: 0 6% 70px;
+}
+
+
+.comments h2 {
+
+font-size: 25px;
+
+margin-bottom: 25px;
+}
+
+
+.comment-boxes {
+
+display: grid;
+
+grid-template-columns: repeat(3, 1fr);
+
+gap: 15px;
+}
+
+
+.comment {
+
+background: white;
+
+padding: 22px;
+
+border: 1px solid #eee;
+}
+
+
+.comment .stars {
+
+margin-bottom: 12px;
+
+font-size: 13px;
+}
+
+
+.comment p {
+
+color: #777;
+
+line-height: 1.9;
+
+font-size: 13px;
+
+margin-bottom: 12px;
+}
+
+
+.comment strong {
+
+font-size: 12px;
+}
+
+
+/* ================= فوتر کوچک ================= */
+
+footer {
+
+background: #292522;
+
+color: white;
+
+padding: 35px 6%;
+}
+
+
+.footer-top {
+
+display: flex;
+
+justify-content: space-between;
+
+gap: 30px;
+}
+
+
+footer h3 {
+
+font-size: 18px;
+
+margin-bottom: 10px;
+}
+
+
+footer p {
+
+color: #999;
+
+font-size: 12px;
+
+line-height: 1.9;
+}
+
+
+footer a {
+
+color: #999;
+
+text-decoration: none;
+
+font-size: 12px;
+
+margin-left: 15px;
+}
+
+
+.copyright {
+
+border-top: 1px solid #444;
+
+margin-top: 25px;
+
+padding-top: 15px;
+
+text-align: center;
+
+color: #666;
+
+font-size: 11px;
+}
+
+
+/* ================= موبایل ================= */
+
+@media(max-width: 850px) {
+
+nav {
+
+    display: none;
+}.products {
+
+grid-template-columns: repeat(2, 1fr);
+}
+
+
+.special {
+
+grid-column: span 2;
+}
+
+
+.daily {
+
+flex-direction: column;
+
+align-items: stretch;
+}
+
+
+.daily-image {
+
+width: 100%;
+}
+
+
+.comment-boxes {
+
+grid-template-columns: 1fr;
+}
+
+
+.footer-top {
+
+flex-direction: column;
+}
+
+}
+
+
+@media(max-width: 500px) {
+
+.intro {
+
+align-items: start;
+
+flex-direction: column;
+
+gap: 15px;
+}
+
+
+.intro h1 {
+
+font-size: 30px;
+}
+
+
+.products {
+
+grid-template-columns: 1fr;
+}
+
+
+.special {
+
+grid-column: span 1;
+
+min-height: 350px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- نوار بالا -->
+
+<div class="notice">
+
+ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان
+
+</div>
+
+
+<!-- هدر -->
+
+<header>
+
+<div class="logo">
+بامداد
+</div>
+
+
+<nav>
+
+<a href="#">
+خانه
+</a>
+
+<a href="#">
+فروشگاه
+</a>
+
+<a href="#">
+جدیدترین‌ها
+</a>
+
+<a href="#">
+تخفیف
+</a>
+
+<a href="#">
+درباره ما
+</a>
+
+</nav>
+
+
+<div class="header-icons">
+
+<span>⌕</span>
+
+<span>♡</span>
+
+<span>🛒</span>
+
+</div>
+
+</header>
+
+
+<!-- معرفی -->
+
+<section class="intro">
+
+<div>
+
+<h1>
+انتخاب امروز
+</h1>
+
+<p>
+محصولاتی که این هفته بیشتر دیده شده‌اند.
+</p>
+
+</div>
+
+
+<a href="#">
+مشاهده همه محصولات ←
+</a>
+
+</section>
+
+
+<!-- دسته بندی کوچک -->
+
+<section class="mini-categories">
+
+<div class="mini-category">
+همه
+</div>
+
+<div class="mini-category">
+لباس زنانه
+</div>
+
+<div class="mini-category">
+لباس مردانه
+</div>
+
+<div class="mini-category">
+کیف
+</div>
+
+<div class="mini-category">
+کفش
+</div>
+
+<div class="mini-category">
+اکسسوری
+</div>
+
+<div class="mini-category">
+حراج
+</div>
+
+</section>
+
+
+<!-- محصولات -->
+
+<section class="products-section">
+
+<div class="products">
+
+
+<!-- کارت ویژه -->
+
+<div class="special">
+
+<small>
+    مجموعه ویژه
+</small>
+
+<h2>
+    حال خوب،
+    از انتخاب خوب شروع میشه.
+</h2>
+
+<p>
+    مجموعه‌ای از لباس‌های کاربردی
+    و ساده برای استایل روزمره.
+</p>
+
+<button>
+    مشاهده مجموعه
+</button>
+
+</div>
+
+
+<!-- محصول -->
+
+<div class="product">
+
+<div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        شومیز لینن
+    </h3>
+
+    <p>
+        سفید
+    </p>
+
+    <div class="price">
+
+        <strong>
+            ۱,۴۵۰,۰۰۰ تومان
+        </strong>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="product"><div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        شلوار راسته
+    </h3>
+
+    <p>
+        کرم
+    </p>
+
+    <div class="price">
+
+        <strong>
+            ۱,۹۵۰,۰۰۰ تومان
+        </strong>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        مانتوی کتان
+    </h3>
+
+    <p>
+        قهوه‌ای
+    </p>
+
+    <div class="price">
+
+        <strong>
+            ۲,۷۵۰,۰۰۰ تومان
+        </strong>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="product">
+
+<div class="product-image">
+    جای تصویر
+</div>
+
+<div class="product-info">
+
+    <h3>
+        کت کوتاه
+    </h3>
+
+    <p>
+        طوسی
+    </p>
+
+    <div class="price">
+
+        <strong>
+            ۳,۱۰۰,۰۰۰ تومان
+        </strong>
+
+        <button class="add">
+            +
+        </button>
+
+    </div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- پیشنهاد روز -->
+
+<section class="daily">
+
+<div class="daily-text">
+
+<small>
+پیشنهاد امروز
+</small>
+
+<h2>
+یک انتخاب،
+با قیمت بهتر.
+</h2>
+
+<p>
+روی محصولات منتخب امروز
+تا ۳۰٪ تخفیف در نظر گرفته شده است.
+</p>
+
+</div>
+
+
+<div class="daily-image">
+
+جای تصویر
+
+</div>
+
+
+<button>
+مشاهده تخفیف
+</button>
+
+</section>
+
+
+<!-- نظرات -->
+
+<section class="comments">
+
+<h2>
+مشتری‌های ما چه می‌گویند؟
+</h2>
+
+
+<div class="comment-boxes">
+
+
+<div class="comment">
+
+<div class="stars">
+    ★★★★★
+</div>
+
+<p>
+    کیفیت لباس‌ها خیلی خوب بود
+    و بسته‌بندی هم عالی بود.
+</p>
+
+<strong>
+    سارا — تهران
+</strong>
+
+</div>
+
+
+<div class="comment">
+
+<div class="stars">
+    ★★★★★
+</div>
+
+<p>
+    طراحی سایت و انتخاب محصولات
+    خیلی مرتب و جذابه.
+</p>
+
+<strong>
+    نازنین — اهواز
+</strong>
+
+</div>
+
+
+<div class="comment">
+
+<div class="stars">
+    ★★★★☆
+</div>
+
+<p>
+    سفارش خیلی سریع به دستم رسید
+    و از خریدم راضی بودم.
+</p>
+
+<strong>
+    مریم — اصفهان
+</strong>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- فوتر -->
+
+<footer>
+
+<div class="footer-top">
+
+<div>
+
+<h3>
+    بامداد
+</h3>
+
+<p>
+    فروشگاه آنلاین پوشاک
+</p></div>
+
+
+<div>
+
+    <a href="#">
+        درباره ما
+    </a>
+
+    <a href="#">
+        قوانین
+    </a>
+
+    <a href="#">
+        پیگیری سفارش
+    </a>
+
+    <a href="#">
+        تماس با ما
+    </a>
+
+</div>
+
+
+<div>
+
+    <p>
+        پشتیبانی:
+        ۰۹۱۲۱۲۳۴۵۶۷۸
+    </p>
+
+    <p>
+        هر روز ۹ تا ۲۱
+    </p>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© ۱۴۰۵ بامداد
+
+</div>
+
+</footer>
+
+
+</body>
+
+</html>

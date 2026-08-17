@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HELL & ROSE | دارک رومنس</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            font-family: Tahoma, Arial, sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at 70% 10%,
+                    rgba(255, 0, 90, .16),
+                    transparent 28%
+                ),
+                radial-gradient(
+                    circle at 15% 70%,
+                    rgba(126, 0, 255, .13),
+                    transparent 30%
+                ),
+                #050307;
+
+            color: #eee;
+
+            overflow-x: hidden;
+        }
+
+
+        /* ================= نورهای شناور ================= */
+
+        .glow-one,
+        .glow-two {
+
+            position: fixed;
+
+            width: 260px;
+
+            height: 260px;
+
+            border-radius: 50%;
+
+            filter: blur(110px);
+
+            pointer-events: none;
+
+            z-index: -1;
+        }
+
+
+        .glow-one {
+
+            background: #ff0055;
+
+            top: 20%;
+
+            right: -130px;
+
+            opacity: .16;
+        }
+
+
+        .glow-two {
+
+            background: #7000ff;
+
+            bottom: 5%;
+
+            left: -130px;
+
+            opacity: .14;
+        }
+
+
+        /* ================= نوار خیلی بالا ================= */
+
+        .whisper {
+
+            text-align: center;
+
+            padding: 8px;
+
+            color: #777;
+
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            border-bottom: 1px solid #21121b;
+        }
+
+
+        .whisper span {
+
+            color: #ff216b;
+
+            text-shadow: 0 0 10px #ff0055;
+        }
+
+
+        /* ================= HEADER ================= */
+
+        header {
+
+            height: 85px;
+
+            padding: 0 7%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            border-bottom: 1px solid #21121b;
+
+            background: rgba(5,3,7,.82);
+
+            backdrop-filter: blur(15px);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 20;
+        }
+
+
+        .logo {
+
+            font-family: Georgia, serif;
+
+            font-size: 25px;
+
+            color: #fff;
+
+            text-shadow:
+                0 0 8px #ff0055,
+                0 0 25px #ff0055;
+        }
+
+
+        .logo span {
+
+            color: #ff216b;
+        }
+
+
+        nav {
+
+            display: flex;
+
+            gap: 28px;
+        }
+
+
+        nav a {
+
+            text-decoration: none;
+
+            color: #777;
+
+            font-size: 11px;
+
+            transition: .3s;
+        }
+
+
+        nav a:hover {
+
+            color: #ff216b;
+
+            text-shadow: 0 0 10px #ff0055;
+        }
+
+
+        .heart {
+
+            font-size: 20px;
+
+            color: #ff216b;
+
+            text-shadow: 0 0 12px #ff0055;
+
+            cursor: pointer;
+        }
+
+
+        /* ================= ورودی جهنم ================= */
+
+        .entrance {
+
+            min-height: 650px;
+
+            padding: 80px 8%;
+
+            position: relative;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            overflow: hidden;
+        }
+
+
+        .entrance::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 650px;
+
+            height: 650px;
+
+            border: 1px solid rgba(255,0,85,.2);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 80px rgba(255,0,85,.12),
+                inset 0 0 80px rgba(255,0,85,.08);
+        }
+
+
+        .entrance::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 420px;
+
+            height: 420px;
+
+            border: 1px solid rgba(124,0,255,.25);transform: rotate(45deg);
+
+box-shadow:
+    0 0 70px rgba(124,0,255,.12);
+}
+
+
+.entrance-content {
+
+position: relative;
+
+z-index: 2;
+
+max-width: 750px;
+}
+
+
+.entrance small {
+
+color: #ff216b;
+
+letter-spacing: 7px;
+
+font-size: 10px;
+
+text-shadow: 0 0 12px #ff0055;
+}
+
+
+.entrance h1 {
+
+font-family: Georgia, serif;
+
+font-size: clamp(65px, 10vw, 130px);
+
+font-weight: normal;
+
+line-height: .95;
+
+margin: 25px 0;
+
+text-shadow:
+    0 0 8px #fff,
+    0 0 25px #ff0055,
+    0 0 60px rgba(255,0,85,.6);
+}
+
+
+.entrance h1 em {
+
+color: #ff216b;
+
+font-style: italic;
+}
+
+
+.entrance p {
+
+color: #888;
+
+font-size: 13px;
+
+line-height: 2.1;
+
+max-width: 470px;
+
+margin: auto;
+}
+
+
+.enter {
+
+display: inline-block;
+
+margin-top: 35px;
+
+padding: 14px 35px;
+
+color: white;
+
+text-decoration: none;
+
+border: 1px solid #ff216b;
+
+clip-path:
+    polygon(
+        8% 0,
+        92% 0,
+        100% 50%,
+        92% 100%,
+        8% 100%,
+        0 50%
+    );
+
+box-shadow:
+    0 0 15px rgba(255,0,85,.4);
+
+transition: .3s;
+}
+
+
+.enter:hover {
+
+background: #ff216b;
+
+color: #080307;
+
+box-shadow:
+    0 0 25px #ff0055,
+    0 0 60px rgba(255,0,85,.5);
+}
+
+
+/* ================= نوشته کناری ================= */
+
+.side-word {
+
+position: absolute;
+
+left: 4%;
+
+top: 50%;
+
+writing-mode: vertical-rl;
+
+color: #3c1b2b;
+
+letter-spacing: 8px;
+
+font-size: 10px;
+}
+
+
+/* ================= نقل قول ================= */
+
+.quote {
+
+margin: 0 8% 100px;
+
+padding: 35px 0;
+
+border-top: 1px solid #2b1420;
+
+border-bottom: 1px solid #2b1420;
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+gap: 30px;
+}
+
+
+.quote strong {
+
+font-family: Georgia, serif;
+
+color: #ff216b;
+
+font-size: 35px;
+
+font-weight: normal;
+}
+
+
+.quote p {
+
+max-width: 500px;
+
+color: #777;
+
+font-family: Georgia, serif;
+
+font-style: italic;
+
+line-height: 1.8;
+}
+
+
+/* ================= محصولات عجیب ================= */
+
+.collection {
+
+padding: 0 8% 110px;
+}
+
+
+.collection-head {
+
+display: flex;
+
+align-items: end;
+
+justify-content: space-between;
+
+margin-bottom: 45px;
+}
+
+
+.collection-head h2 {
+
+font-family: Georgia, serif;
+
+font-size: 42px;
+
+font-weight: normal;
+}
+
+
+.collection-head span {
+
+color: #ff216b;
+
+font-size: 10px;
+
+letter-spacing: 3px;
+}
+
+
+.pieces {
+
+display: grid;
+
+grid-template-columns:
+    1fr
+    .65fr
+    1.2fr;
+
+gap: 22px;
+
+align-items: start;
+}
+
+
+/* کارت اول */
+
+.piece:nth-child(1) {
+
+margin-top: 70px;
+}
+
+
+.piece:nth-child(2) {
+
+margin-top: 0;
+}
+
+
+.piece:nth-child(3) {
+
+margin-top: 130px;
+}
+
+
+.piece-image {
+
+height: 360px;background:
+                linear-gradient(
+                    145deg,
+                    #180812,
+                    #08060b
+                );
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #49303a;
+
+            font-size: 10px;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        /* شکل‌های متفاوت */
+
+        .piece:nth-child(1) .piece-image {
+
+            clip-path:
+                polygon(
+                    8% 0,
+                    100% 0,
+                    92% 92%,
+                    0 100%
+                );
+
+            border-top: 1px solid #ff216b;
+        }
+
+
+        .piece:nth-child(2) .piece-image {
+
+            height: 280px;
+
+            clip-path:
+                polygon(
+                    50% 0,
+                    100% 20%,
+                    82% 100%,
+                    15% 88%,
+                    0 25%
+                );
+
+            border: 1px solid #7300ff;
+        }
+
+
+        .piece:nth-child(3) .piece-image {
+
+            height: 420px;
+
+            clip-path:
+                polygon(
+                    0 10%,
+                    90% 0,
+                    100% 85%,
+                    15% 100%
+                );
+
+            border-bottom: 1px solid #ff216b;
+        }
+
+
+        .piece-image::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 100%;
+
+            height: 1px;
+
+            background: #ff216b;
+
+            box-shadow: 0 0 20px #ff0055;
+
+            transform: rotate(-35deg);
+
+            opacity: .5;
+        }
+
+
+        .piece-info {
+
+            padding: 18px 8px;
+        }
+
+
+        .piece-info small {
+
+            color: #ff216b;
+
+            font-size: 9px;
+
+            letter-spacing: 2px;
+        }
+
+
+        .piece-info h3 {
+
+            font-family: Georgia, serif;
+
+            font-size: 22px;
+
+            font-weight: normal;
+
+            margin: 8px 0;
+        }
+
+
+        .piece-info p {
+
+            color: #666;
+
+            font-size: 11px;
+
+            line-height: 1.8;
+        }
+
+
+        .piece-price {
+
+            margin-top: 12px;
+
+            color: #ddd;
+
+            font-size: 12px;
+        }
+
+
+        /* ================= حلقه وسط ================= */
+
+        .portal {
+
+            margin: 20px 8% 110px;
+
+            min-height: 430px;
+
+            position: relative;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+        }
+
+
+        .portal-ring {
+
+            position: absolute;
+
+            width: 360px;
+
+            height: 360px;
+
+            border: 1px solid #ff216b;
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 25px rgba(255,0,85,.35),
+                inset 0 0 30px rgba(255,0,85,.2);
+        }
+
+
+        .portal-ring::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 35px;
+
+            border: 1px solid #7100ff;
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 30px rgba(113,0,255,.4);
+        }
+
+
+        .portal-content {
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        .portal-content small {
+
+            color: #777;
+
+            letter-spacing: 4px;
+        }
+
+
+        .portal-content h2 {
+
+            font-family: Georgia, serif;
+
+            font-size: 55px;
+
+            font-weight: normal;
+
+            color: #ff216b;
+
+            text-shadow:
+                0 0 15px #ff0055,
+                0 0 40px #ff0055;
+
+            margin: 15px 0;
+        }
+
+
+        .portal-content p {
+
+            color: #777;
+
+            font-size: 12px;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* ================= تکه های کوچک ================= */
+
+        .small-pieces {
+
+            display: grid;
+
+            grid-template-columns:
+                1.4fr
+                .8fr
+                1fr
+                .7fr;
+
+            gap: 15px;align-items: end;
+        }
+
+
+        .small-piece {
+
+            padding: 18px;
+
+            min-height: 190px;
+
+            background: rgba(15,8,16,.8);
+
+            border: 1px solid #291623;
+
+            position: relative;
+        }
+
+
+        .small-piece:nth-child(1) {
+
+            min-height: 240px;
+
+            border-color: #ff216b;
+        }
+
+
+        .small-piece:nth-child(3) {
+
+            min-height: 210px;
+
+            border-color: #7100ff;
+        }
+
+
+        .small-piece::before {
+
+            content: "✦";
+
+            position: absolute;
+
+            top: 15px;
+
+            left: 15px;
+
+            color: #ff216b;
+
+            text-shadow: 0 0 10px #ff0055;
+        }
+
+
+        .small-piece .empty {
+
+            height: 120px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #3c2934;
+
+            font-size: 10px;
+        }
+
+
+        .small-piece h3 {
+
+            font-family: Georgia, serif;
+
+            font-weight: normal;
+
+            font-size: 17px;
+        }
+
+
+        .small-piece p {
+
+            color: #666;
+
+            font-size: 10px;
+
+            margin-top: 7px;
+        }
+
+
+        /* ================= فوتر ================= */
+
+        footer {
+
+            margin-top: 100px;
+
+            padding: 50px 8% 20px;
+
+            border-top: 1px solid #21121b;
+
+            background: #030205;
+        }
+
+
+        .footer-main {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 40px;
+        }
+
+
+        footer h3 {
+
+            font-family: Georgia, serif;
+
+            font-size: 25px;
+
+            font-weight: normal;
+
+            color: #ff216b;
+
+            text-shadow: 0 0 10px #ff0055;
+
+            margin-bottom: 12px;
+        }
+
+
+        footer p,
+        footer a {
+
+            color: #555;
+
+            text-decoration: none;
+
+            font-size: 10px;
+
+            line-height: 2.3;
+
+            display: block;
+        }
+
+
+        footer a:hover {
+
+            color: #ff216b;
+        }
+
+
+        .copyright {
+
+            text-align: center;
+
+            margin-top: 45px;
+
+            padding-top: 15px;
+
+            border-top: 1px solid #181018;
+
+            color: #3d3038;
+
+            font-size: 9px;
+
+            letter-spacing: 2px;
+        }
+
+
+        /* ================= موبایل ================= */
+
+        @media(max-width: 800px) {
+
+            nav {
+                display: none;
+            }
+
+
+            .entrance h1 {
+                font-size: 70px;
+            }
+
+
+            .pieces {
+
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .piece:nth-child(3) {
+                margin-top: 0;
+            }
+
+
+            .small-pieces {
+
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .footer-main {
+
+                flex-direction: column;
+            }
+
+        }
+
+
+        @media(max-width: 550px) {
+
+            .entrance {
+                min-height: 570px;
+            }
+
+
+            .entrance::before {
+                width: 400px;
+                height: 400px;
+            }
+
+
+            .entrance::after {
+                width: 270px;
+                height: 270px;
+            }
+
+
+            .entrance h1 {
+                font-size: 58px;
+            }
+
+
+            .quote {
+                flex-direction: column;
+                align-items: start;
+            }
+
+
+            .pieces {
+                grid-template-columns: 1fr;
+            }
+
+
+            .piece:nth-child(1),
+            .piece:nth-child(3) {
+                margin-top: 0;
+            }
+
+
+            .portal-ring {
+                width: 290px;
+                height: 290px;
+            }
+
+
+            .portal-content h2 {
+                font-size: 40px;
+            }
+
+
+            .small-pieces {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="glow-one"></div>
+    <div class="glow-two"></div>
+
+
+    <!-- نوار بالا -->
+
+    <div class="whisper"><span>✦</span>
+
+        چیزی که دنبالش می‌گردی،
+        شاید اینجا منتظرت باشد.
+
+    </div>
+
+
+    <!-- هدر -->
+
+    <header>
+
+
+        <div class="logo">
+
+            HELL
+            <span>&</span>
+            ROSE
+
+        </div>
+
+
+        <nav>
+
+            <a href="#">
+                خانه
+            </a>
+
+            <a href="#">
+                لباس‌ها
+            </a>
+
+            <a href="#">
+                مجموعه‌ها
+            </a>
+
+            <a href="#">
+                اکسسوری
+            </a>
+
+            <a href="#">
+                تماس
+            </a>
+
+        </nav>
+
+
+        <div class="heart">
+
+            ♡
+
+        </div>
+
+
+    </header>
+
+
+    <!-- ورودی -->
+
+    <section class="entrance">
+
+
+        <div class="side-word">
+
+            LOVE • LUST • CHAOS
+
+        </div>
+
+
+        <div class="entrance-content">
+
+
+            <small>
+                ENTER THE FORBIDDEN COLLECTION
+            </small>
+
+
+            <h1>
+
+                Welcome
+                <br>
+
+                to <em>Hell.</em>
+
+            </h1>
+
+
+            <p>
+
+                اینجا جاییه که عشق،
+                تاریکی و وسوسه
+                با هم ملاقات می‌کنن.
+
+            </p>
+
+
+            <a href="#collection" class="enter">
+
+                وارد شو
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- نقل قول -->
+
+    <section class="quote">
+
+
+        <strong>
+            «عشق همیشه نجاتت نمی‌دهد.»
+        </strong>
+
+
+        <p>
+
+            بعضی شب‌ها باید در تاریکی گم شوی
+            تا چیزی را پیدا کنی که همیشه
+            درون خودت پنهان کرده بودی.
+
+        </p>
+
+
+    </section>
+
+
+    <!-- مجموعه -->
+
+    <section class="collection" id="collection">
+
+
+        <div class="collection-head">
+
+
+            <h2>
+                Forbidden Pieces
+            </h2>
+
+
+            <span>
+                03 / DARK ROMANCE
+            </span>
+
+
+        </div>
+
+
+        <div class="pieces">
+
+
+            <!-- محصول ۱ -->
+
+            <div class="piece">
+
+
+                <div class="piece-image">
+
+                    جای تصویر
+
+                </div>
+
+
+                <div class="piece-info">
+
+                    <small>
+                        01 / DESIRE
+                    </small>
+
+
+                    <h3>
+                        لباس گناه
+                    </h3>
+
+
+                    <p>
+                        مشکی، بلند و ساخته شده
+                        برای شب‌هایی که قرار نیست فراموش شوند.
+                    </p>
+
+
+                    <div class="piece-price">
+                        ۳,۹۰۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- محصول ۲ -->
+
+            <div class="piece">
+
+
+                <div class="piece-image">
+
+                    جای تصویر
+
+                </div>
+
+
+                <div class="piece-info">
+
+                    <small>
+                        02 / SIN
+                    </small>
+
+
+                    <h3>
+                        کرست خون
+                    </h3>
+
+
+                    <p>
+                        جزئیاتی که قرار نیست
+                        کسی به راحتی از آن چشم بردارد.
+                    </p>
+
+
+                    <div class="piece-price">
+                        ۲,۷۰۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- محصول ۳ -->
+
+            <div class="piece">
+
+
+                <div class="piece-image">
+
+                    جای تصویر
+
+                </div>
+
+
+                <div class="piece-info">
+
+                    <small>
+                        03 / OBSESSION
+                    </small>
+
+
+                    <h3>
+                        کت شبانه
+                    </h3>
+
+
+                    <p>
+                        تیره، سنگین و کمی خطرناک.
+                    </p>
+
+
+                    <div class="piece-price">
+                        ۴,۲۰۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- پورتال -->
+
+    <section class="portal"><div class="portal-ring"></div>
+
+
+        <div class="portal-content">
+
+
+            <small>
+                THE NIGHT IS YOURS
+            </small>
+
+
+            <h2>
+                Midnight Sale
+            </h2>
+
+
+            <p>
+                انتخاب‌های ممنوعه با قیمت‌های وسوسه‌انگیز
+            </p>
+
+
+            <a href="#" class="enter">
+                دیدن حراج
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- محصولات کوچک -->
+
+    <section class="collection">
+
+
+        <div class="collection-head">
+
+
+            <h2>
+                Little Temptations
+            </h2>
+
+
+            <span>
+                SMALL / DARK / BEAUTIFUL
+            </span>
+
+        </div>
+
+
+        <div class="small-pieces">
+
+
+            <div class="small-piece">
+
+
+                <div class="empty">
+                    جای تصویر
+                </div>
+
+
+                <h3>
+                    گردنبند خون
+                </h3>
+
+
+                <p>
+                    ۹۸۰,۰۰۰ تومان
+                </p>
+
+            </div>
+
+
+            <div class="small-piece">
+
+
+                <div class="empty">
+                    جای تصویر
+                </div>
+
+
+                <h3>
+                    انگشتر شب
+                </h3>
+
+
+                <p>
+                    ۶۵۰,۰۰۰ تومان
+                </p>
+
+            </div>
+
+
+            <div class="small-piece">
+
+
+                <div class="empty">
+                    جای تصویر
+                </div>
+
+
+                <h3>
+                    کیف وسوسه
+                </h3>
+
+
+                <p>
+                    ۱,۶۰۰,۰۰۰ تومان
+                </p>
+
+            </div>
+
+
+            <div class="small-piece">
+
+
+                <div class="empty">
+                    جای تصویر
+                </div>
+
+
+                <h3>
+                    دستکش مشکی
+                </h3>
+
+
+                <p>
+                    ۷۲۰,۰۰۰ تومان
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- فوتر -->
+
+    <footer>
+
+
+        <div class="footer-main">
+
+
+            <div>
+
+                <h3>
+                    HELL & ROSE
+                </h3>
+
+                <p>
+                    فروشگاهی برای عاشقان
+                    تاریکی، عشق و استایل متفاوت.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <a href="#">
+                    درباره ما
+                </a>
+
+                <a href="#">
+                    قوانین خرید
+                </a>
+
+                <a href="#">
+                    ارسال سفارش
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    ۰۹۱۲۱۲۳۴۵۶۷۸
+                </p>
+
+                <p>
+                    hello@hellandrose.ir
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="copyright">
+
+            ENTER AT YOUR OWN RISK ✦
+
+        </div>
+
+
+    </footer>
+
+
+</body>
+
+</html>
