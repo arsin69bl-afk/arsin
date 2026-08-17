@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Melody | نمونه‌کار طراحی سایت</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            font-family: Tahoma, Arial, sans-serif;
+
+            background: #08070b;
+
+            color: #f5f2f5;
+
+            overflow-x: hidden;
+        }
+
+
+        /* نورهای پس‌زمینه */
+
+        body::before {
+
+            content: "";
+
+            position: fixed;
+
+            width: 500px;
+
+            height: 500px;
+
+            border-radius: 50%;
+
+            background: #ff0066;
+
+            filter: blur(180px);
+
+            opacity: .08;
+
+            top: -200px;
+
+            right: -150px;
+
+            pointer-events: none;
+        }
+
+
+        body::after {
+
+            content: "";
+
+            position: fixed;
+
+            width: 450px;
+
+            height: 450px;
+
+            border-radius: 50%;
+
+            background: #6500ff;
+
+            filter: blur(180px);
+
+            opacity: .08;
+
+            bottom: -180px;
+
+            left: -150px;
+
+            pointer-events: none;
+        }
+
+
+        /* هدر */
+
+        header {
+
+            width: 100%;
+
+            padding: 25px 7%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            border-bottom: 1px solid #211c25;
+
+            position: relative;
+
+            z-index: 5;
+        }
+
+
+        .logo {
+
+            font-family: Georgia, serif;
+
+            font-size: 25px;
+
+            letter-spacing: 2px;
+        }
+
+
+        .logo span {
+
+            color: #ff2673;
+
+            text-shadow: 0 0 12px #ff0066;
+        }
+
+
+        header p {
+
+            color: #666;
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+        }
+
+
+        /* معرفی */
+
+        .hero {
+
+            min-height: 600px;
+
+            padding: 100px 8%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 60px;
+        }
+
+
+        .hero-text {
+
+            max-width: 650px;
+        }
+
+
+        .hero-text small {
+
+            color: #ff2673;
+
+            letter-spacing: 5px;
+
+            font-size: 10px;
+        }
+
+
+        .hero-text h1 {
+
+            font-family: Georgia, serif;
+
+            font-size: clamp(55px, 8vw, 100px);
+
+            font-weight: normal;
+
+            line-height: 1;
+
+            margin: 25px 0;
+
+            text-shadow:
+                0 0 10px rgba(255,255,255,.2),
+                0 0 35px rgba(255,0,102,.2);
+        }
+
+
+        .hero-text h1 span {
+
+            color: #ff2673;
+
+            font-style: italic;
+
+            text-shadow:
+                0 0 12px #ff0066,
+                0 0 35px rgba(255,0,102,.5);
+        }
+
+
+        .hero-text p {
+
+            max-width: 480px;
+
+            color: #888;
+
+            font-size: 13px;
+
+            line-height: 2;
+
+            margin-bottom: 30px;
+        }
+
+
+        .scroll {
+
+            color: #555;
+
+            font-size: 10px;
+
+            letter-spacing: 3px;
+        }
+
+
+        /* عدد پروژه‌ها */
+
+        .number {
+
+            font-family: Georgia, serif;
+
+            font-size: 150px;
+
+            color: #151219;
+
+            line-height: 1;
+
+            user-select: none;
+        }
+
+
+        /* عنوان پروژه‌ها */
+
+        .projects {
+
+            padding: 20px 8% 120px;
+        }
+
+
+        .section-title {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            border-bottom: 1px solid #211c25;
+
+            padding-bottom: 20px;
+
+            margin-bottom: 45px;
+        }
+
+
+        .section-title h2 {
+
+            font-family: Georgia, serif;
+
+            font-weight: normal;
+
+            font-size: 35px;
+        }
+
+
+        .section-title span {
+
+            color: #555;font-size: 10px;
+
+            letter-spacing: 3px;
+        }
+
+
+        /* گرید پروژه‌ها */
+
+        .project-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1.2fr
+                .8fr
+                1fr;
+
+            gap: 20px;
+
+            align-items: start;
+        }
+
+
+        .project {
+
+            text-decoration: none;
+
+            color: white;
+
+            display: block;
+
+            transition: .35s;
+        }
+
+
+        .project:nth-child(2) {
+
+            margin-top: 80px;
+        }
+
+
+        .project:nth-child(3) {
+
+            margin-top: 30px;
+        }
+
+
+        .project:hover {
+
+            transform: translateY(-8px);
+        }
+
+
+        .project-preview {
+
+            height: 360px;
+
+            background: #111017;
+
+            border: 1px solid #28232d;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .project:nth-child(1)
+        .project-preview {
+
+            border-color: #9b755c;
+        }
+
+
+        .project:nth-child(2)
+        .project-preview {
+
+            border-color: #ff0066;
+
+            box-shadow:
+                0 0 25px rgba(255,0,102,.08);
+        }
+
+
+        .project:nth-child(3)
+        .project-preview {
+
+            border-color: #00ffff;
+
+            box-shadow:
+                0 0 25px rgba(0,255,255,.07);
+        }
+
+
+        .project-preview::before {
+
+            content: "WEB PROJECT";
+
+            position: absolute;
+
+            top: 15px;
+
+            right: 15px;
+
+            font-size: 9px;
+
+            color: #555;
+
+            letter-spacing: 2px;
+        }
+
+
+        .preview-name {
+
+            font-family: Georgia, serif;
+
+            font-size: 35px;
+
+            color: #555;
+
+            transition: .3s;
+        }
+
+
+        .project:hover .preview-name {
+
+            color: white;
+
+            text-shadow:
+                0 0 15px #ff0066;
+        }
+
+
+        .project-info {
+
+            padding: 17px 5px;
+        }
+
+
+        .project-info small {
+
+            color: #ff2673;
+
+            font-size: 9px;
+
+            letter-spacing: 2px;
+        }
+
+
+        .project-info h3 {
+
+            font-family: Georgia, serif;
+
+            font-size: 23px;
+
+            font-weight: normal;
+
+            margin: 8px 0;
+        }
+
+
+        .project-info p {
+
+            color: #666;
+
+            font-size: 11px;
+
+            line-height: 1.8;
+        }
+
+
+        /* پروژه‌های کوچک */
+
+        .more-projects {
+
+            margin-top: 25px;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 15px;
+        }
+
+
+        .mini-project {
+
+            min-height: 190px;
+
+            padding: 25px;
+
+            background: #0d0b11;
+
+            border: 1px solid #211c25;
+
+            text-decoration: none;
+
+            color: white;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: space-between;
+
+            transition: .3s;
+        }
+
+
+        .mini-project:hover {
+
+            border-color: #ff2673;
+
+            box-shadow:
+                0 0 20px rgba(255,0,102,.1);
+        }
+
+
+        .mini-project span {
+
+            color: #555;
+
+            font-size: 10px;
+        }
+
+
+        .mini-project h3 {
+
+            font-family: Georgia, serif;
+
+            font-size: 24px;
+
+            font-weight: normal;
+        }
+
+
+        .mini-project p {
+
+            color: #666;
+
+            font-size: 10px;
+        }
+
+
+        /* درباره */
+
+        .about {
+
+            margin: 0 8% 100px;
+
+            padding: 50px;
+
+            border-top: 1px solid #211c25;
+
+            border-bottom: 1px solid #211c25;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 50px;
+        }
+
+
+        .about h2 {
+
+            font-family: Georgia, serif;
+
+            font-size: 35px;
+
+            font-weight: normal;
+
+            white-space: nowrap;
+        }
+
+
+        .about p {max-width: 600px;
+
+            color: #777;
+
+            font-size: 12px;
+
+            line-height: 2.2;
+        }
+
+
+        /* فوتر */
+
+        footer {
+
+            padding: 35px 8%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            color: #444;
+
+            font-size: 10px;
+        }
+
+
+        footer strong {
+
+            color: #ff2673;
+
+            font-family: Georgia, serif;
+
+            font-size: 16px;
+        }
+
+
+        /* موبایل */
+
+        @media(max-width: 800px) {
+
+            .hero {
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                padding-top: 70px;
+            }
+
+
+            .number {
+
+                font-size: 90px;
+            }
+
+
+            .project-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .project:nth-child(2),
+            .project:nth-child(3) {
+
+                margin-top: 0;
+            }
+
+
+            .more-projects {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .about {
+
+                flex-direction: column;
+
+                padding: 30px;
+            }
+
+
+            footer {
+
+                flex-direction: column;
+
+                gap: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- هدر -->
+
+    <header>
+
+        <div class="logo">
+
+            MELODY
+            <span>✦</span>
+
+        </div>
+
+
+        <p>
+            WEB DESIGN / PORTFOLIO
+        </p>
+
+    </header>
+
+
+    <!-- معرفی -->
+
+    <section class="hero">
+
+
+        <div class="hero-text">
+
+
+            <small>
+                HELLO, I'M MELODY
+            </small>
+
+
+            <h1>
+
+                Web
+                <br>
+
+                <span>Design</span>
+                Portfolio
+
+            </h1>
+
+
+            <p>
+
+                مجموعه‌ای از پروژه‌های طراحی وب
+                با تمرکز روی فروشگاه‌های آنلاین،
+                طراحی‌های دارک، نئونی و متفاوت.
+
+            </p>
+
+
+            <div class="scroll">
+
+                ↓
+                SCROLL TO EXPLORE
+
+            </div>
+
+
+        </div>
+
+
+        <div class="number">
+
+            06
+
+        </div>
+
+
+    </section>
+
+
+    <!-- پروژه‌ها -->
+
+    <section class="projects">
+
+
+        <div class="section-title">
+
+
+            <h2>
+                Selected Works
+            </h2>
+
+
+            <span>
+                2026 / 06 PROJECTS
+            </span>
+
+
+        </div>
+
+
+        <div class="project-grid">
+
+
+            <!-- بامداد -->
+
+            <a href="bamdad.html"
+               class="project">
+
+
+                <div class="project-preview">
+
+                    <div class="preview-name">
+                        BAMDAD
+                    </div>
+
+                </div>
+
+
+                <div class="project-info">
+
+                    <small>
+                        01 / FASHION
+                    </small>
+
+
+                    <h3>
+                        بامداد
+                    </h3>
+
+
+                    <p>
+                        فروشگاه لباس با طراحی مینیمال و مدرن.
+                    </p>
+
+                </div>
+
+
+            </a>
+
+
+            <!-- هل اند رز -->
+
+            <a href="hell.html"
+               class="project">
+
+
+                <div class="project-preview">
+
+                    <div class="preview-name">
+                        HELL & ROSE
+                    </div>
+
+                </div>
+
+
+                <div class="project-info">
+
+                    <small>
+                        02 / DARK ROMANCE
+                    </small>
+
+
+                    <h3>
+                        Hell & Rose
+                    </h3>
+
+
+                    <p>
+                        فروشگاه دارک رومنس با فضای نئونی و جهنمی.
+                    </p>
+
+                </div>
+
+
+            </a>
+
+
+            <!-- نئون -->
+
+            <a href="neon.html"
+               class="project">
+
+
+                <div class="project-preview"><div class="preview-name">
+                        NEON
+                    </div>
+
+                </div>
+
+
+                <div class="project-info">
+
+                    <small>
+                        03 / NIGHT CLUB
+                    </small>
+
+
+                    <h3>
+                        Neon Night
+                    </h3>
+
+
+                    <p>
+                        فروشگاه لباس با فضای نئون و کلاب شبانه.
+                    </p>
+
+                </div>
+
+
+            </a>
+
+
+        </div>
+
+
+        <!-- سه پروژه دیگر -->
+
+        <div class="more-projects">
+
+
+            <a href="mahposh.html"
+               class="mini-project">
+
+
+                <span>
+                    04 / FASHION
+                </span>
+
+
+                <h3>
+                    ماه‌پوش
+                </h3>
+
+
+                <p>
+                    فروشگاه لباس ایرانی
+                </p>
+
+
+            </a>
+
+
+            <a href="sayeh.html"
+               class="mini-project">
+
+
+                <span>
+                    05 / DARK FASHION
+                </span>
+
+
+                <h3>
+                    سایه
+                </h3>
+
+
+                <p>
+                    فروشگاه با فضای تاریک و مرموز
+                </p>
+
+
+            </a>
+
+
+            <a href="fashion.html"
+               class="mini-project">
+
+
+                <span>
+                    06 / FASHION
+                </span>
+
+
+                <h3>
+                    Fashion Store
+                </h3>
+
+
+                <p>
+                    فروشگاه لباس آنلاین
+                </p>
+
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- درباره -->
+
+    <section class="about">
+
+
+        <h2>
+            About
+        </h2>
+
+
+        <p>
+
+            این صفحه مجموعه‌ای از نمونه‌کارهای
+            طراحی وب من است.
+            هر پروژه با HTML و CSS ساخته شده
+            و برای نمایش ایده‌های متفاوت در طراحی
+            فروشگاه‌های آنلاین ایجاد شده است.
+
+        </p>
+
+
+    </section>
+
+
+    <!-- فوتر -->
+
+    <footer>
+
+
+        <strong>
+            MELODY ✦
+        </strong>
+
+
+        <span>
+            WEB DESIGN PORTFOLIO — 2026
+        </span>
+
+
+    </footer>
+
+
+</body>
+
+</html>
